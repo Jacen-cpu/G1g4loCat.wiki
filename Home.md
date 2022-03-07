@@ -16,6 +16,16 @@
 
 访问文件的功能，这里主要就是一个文件的读取可以用普通的InputStream，省事就用hutool。
 
+## Servlet Configure
+
+Servlet全称为Java Server Applet。另一个概念就是Servlet容器，用来载入和管理这些具体的Servlet类。所以这里实质上进行了两层Abstraction。
+
+来点名言：
+
+> All problems in computer science can be solved by adding additional layer of indirection.
+
+这里的设计相当于实现Servlet容器。
+
 ## Catalina
 
 这里主要是实现一些Tomcat的一些内部类。这里也是为了实现cat的一个可配置化的目的。xml是一种常用的数据传输格式。还是那句名言“All computer science can be solved by adding additional layer of indirection”。每个类之间的关系是一种双向关联的关系。这样达到了一层一层解析xml配置文件的目的。
